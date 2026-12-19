@@ -7,6 +7,12 @@ Releases before 0.0.18 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.0.39] - 2026-12-19
+
+### Changed
+
+- Published from the GitHub organisation `meddleware-hq`: the repository moved, so the release signature, provenance and registry namespace follow. No code change.
+
 ## [0.0.38] - 2026-12-19
 
 ### Changed
